@@ -1,2 +1,6 @@
-Home
-[Case-Diagram](Case-Diagram)
+-[Home](https://github.com/pulkjr/NTAPPerf/wiki/)
+-[Introduction](Introduction)
+-[Problem Statement and Goal](Problem-Statement-and-Goal)
+-[Case-Diagram](Case-Diagram)
+-[System Requirements](System-Requirements)
+-[PowerShell Execution Policy](PowerShell-Execution-Policy)
