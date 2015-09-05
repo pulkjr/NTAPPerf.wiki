@@ -68,3 +68,9 @@ Below are the main Cluster Components subject to resource contention, the counte
 	system                                             admin
 	system:constituent                                 admin
 	system:node                                        admin
+
+| Left-Aligned  | Center Aligned  | Right Aligned |
+| :------------ |:---------------:| -----:|
+| col 3 is      | some wordy text | $1600 |
+| col 2 is      | centered        |   $12 |
+| zebra stripes | are neat        |    $1 |
