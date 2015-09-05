@@ -1,15 +1,15 @@
 Below are the main Cluster Components subject to resource contention, the counters that this tool looks at and their required permissions, per NetApp [ECMP 1653272](https://library.netapp.com/ecmdocs/ECMP1653272/html/GUID-6B3E55C3-BD76-4B3D-A9CC-FA0128B60D19.html):
 | ObjName | Name | USE | PrivilegeLevel | Unit |
 | :------------ | :------------ | :------------ | :------------ | :------------ |
-| aggregate|total_transfers|utilization|admin|per_sec |
-| aggregate|total_transfers_hdd|utilization|admin|per_sec |
-| aggregate|total_transfers_ssd|utilization|admin|per_sec |
-| aggregate|user_reads|utilization|admin|per_sec |
-| aggregate|user_reads_hdd|utilization|admin|per_sec |
-| aggregate|user_reads_ssd|utilization|admin|per_sec |
-| aggregate|user_writes|utilization|admin|per_sec |
-| aggregate|user_writes_hdd|utilization|admin|per_sec |
-| aggregate|user_writes_ssd|utilization|admin|per_sec |
+| aggregate | total_transfers | utilization | admin | per_sec |
+| aggregate | total_transfers_hdd | utilization | admin | per_sec |
+| aggregate | total_transfers_ssd | utilization | admin | per_sec |
+| aggregate | user_reads|utilization|admin|per_sec |
+| aggregate | user_reads_hdd|utilization|admin|per_sec |
+| aggregate | user_reads_ssd|utilization|admin|per_sec |
+| aggregate | user_writes|utilization|admin|per_sec |
+| aggregate | user_writes_hdd|utilization|admin|per_sec |
+| aggregate | user_writes_ssd|utilization|admin|per_sec |
 | volume|read_latency|Saturation|admin|microsec |
 | volume|read_ops|Utilization|admin|per_sec |
 | volume|write_latency|saturation|admin|microsec |
