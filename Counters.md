@@ -1,4 +1,4 @@
-Below are the main Cluster Components subject to resource contention and their required permissions, per NetApp [ECMP 1653272](https://library.netapp.com/ecmdocs/ECMP1653272/html/GUID-6B3E55C3-BD76-4B3D-A9CC-FA0128B60D19.html):
+Below are the main Cluster Components subject to resource contention, the counters that this tool looks at and their required permissions, per NetApp [ECMP 1653272](https://library.netapp.com/ecmdocs/ECMP1653272/html/GUID-6B3E55C3-BD76-4B3D-A9CC-FA0128B60D19.html):
 ##Network
 	fcp_lif                                            admin
 	fcp_lif:node                                       admin
