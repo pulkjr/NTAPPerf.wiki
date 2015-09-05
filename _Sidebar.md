@@ -4,6 +4,9 @@
 - NTAPPerf Tool Details
  - [Counters Used](Counters)
  - [Case-Diagram](Case-Diagram)
+- Initial Setup
  - [System Requirements](System-Requirements)
  - [PowerShell Execution Policy](PowerShell-Execution-Policy)
+- First Time Use
+- Output
  - [Output Demo](http://htmlpreview.github.io/?https://raw.githubusercontent.com/pulkjr/NTAPPerf/master/Git_Resources/NTAPPerf_Report.html)
