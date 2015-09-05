@@ -4,19 +4,17 @@ Below are the main Cluster Components subject to resource contention, the counte
 	fcp_lif:node                                       admin
 	fcp_lif:port                                       admin
 	fcp_lif:vserver                                    admin
-	fcp_port                                           diag
-	fcp_port:node                                      diag	
 	iscsi_lif                                          admin
 	iscsi_lif:node                                     admin
 	iscsi_lif:vserver                                  admin
 	lif                                                admin
 	lif:vserver                                        admin
-	nblade_cifs                                        admin
 
 ##Network Processing
-	cifs                                               admin
-	cifs:node                                          admin
-	cifs:vserver                                       admin
+	cifs_latency                                       admin
+	cifs_ops                                           admin
+	cifs_read_ops                                      admin
+	cifs_write_ops                                     admin
 	logical_replication_destination                    admin
 	logical_replication_source                         admin
 	nfsv3                                              admin
