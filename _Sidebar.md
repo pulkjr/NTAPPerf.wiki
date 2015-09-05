@@ -4,3 +4,4 @@
  - [Case-Diagram](Case-Diagram)
  - [System Requirements](System-Requirements)
  - [PowerShell Execution Policy](PowerShell-Execution-Policy)
+- [Output Demo](https://github.com/pulkjr/NTAPPerf/blob/master/Git_Resources/NTAPPerf_Report.html)
