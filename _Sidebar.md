@@ -4,6 +4,7 @@
 - NTAPPerf Tool Details
  - [Counters Used](Counters)
  - [Case-Diagram](Case-Diagram)
+ - [Sequence-Diagram](Sequence-Diagram)
  - [Class-Diagram](Class-Diagram)
 - Initial Setup
  - [System Requirements](System-Requirements)
