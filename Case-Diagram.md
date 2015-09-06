@@ -1,1 +1,1 @@
-![NTAP Performance Case](https://github.com/pulkjr/NTAPPerf/blob/master/Git_Resources/NTAP_Perf_Case.png)
+![NTAP Performance Case](https://github.com/pulkjr/NTAPPerf/blob/master/Git_Resources/NTAPPerf_Case_Diagram.png)
