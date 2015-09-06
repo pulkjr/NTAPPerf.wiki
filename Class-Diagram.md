@@ -1,0 +1,1 @@
+![NTAP Performance Class](https://github.com/pulkjr/NTAPPerf/blob/master/Git_Resources/NTAPPerf_Class_Diagram.png)
