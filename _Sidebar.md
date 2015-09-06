@@ -4,6 +4,7 @@
 - NTAPPerf Tool Details
  - [Counters Used](Counters)
  - [Case-Diagram](Case-Diagram)
+ - [Class-Diagram](Class-Diagram)
 - Initial Setup
  - [System Requirements](System-Requirements)
  - [PowerShell Execution Policy](PowerShell-Execution-Policy)
