@@ -1,0 +1,1 @@
+![NTAP Performance Sequence](https://github.com/pulkjr/NTAPPerf/blob/master/Git_Resources/NTAPPerf_Sequence_Diagram.png)
