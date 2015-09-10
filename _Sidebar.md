@@ -6,6 +6,7 @@
  - [Case-Diagram](Case-Diagram)
  - [Sequence-Diagram](Sequence-Diagram)
  - [Class-Diagram](Class-Diagram)
+ - [Tested-Configurations](Tested-Configurations)
 - Initial Setup
  - [System Requirements](System-Requirements)
  - [PowerShell Execution Policy](PowerShell-Execution-Policy)
